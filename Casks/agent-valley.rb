@@ -1,6 +1,6 @@
 cask "agent-valley" do
-  version "0.3.34"
-  sha256 "6ed6f6ce2dba7746c49580d9fea21ed590652e232aae7162322ef9143ba5b4a3"
+  version "0.3.35"
+  sha256 "a71720ac3ced8f981a126fb079e684dbe78c1bbd81578a63193ad73619ce2c2a"
 
   url "https://github.com/morsechimwai/agent-valley/releases/download/v#{version}/AgentValley.dmg"
   name "AgentValley"
